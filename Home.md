@@ -1,4 +1,4 @@
-Welcome to the CLEpy-Guide-to-Cleveland wiki!
+# CLEpy's Guide to Cleveland
 
 This guide is meant to serve as a resource for PyCon 2018-2019 attendees who are visiting Cleveland, from the perspective of CLEpy members. It is not meant as a general tourism guide (as there are plenty of those already!)
 
