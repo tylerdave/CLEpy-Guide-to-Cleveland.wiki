@@ -14,4 +14,19 @@ The Side Quest focuses on all things geek & beer. Tabletop Games, Geeks Who Drin
 
 * [Website](http://www.thesidequestbar.com/)
 * [17900 Detroit Ave, Lakewood, OH 44107](https://goo.gl/maps/NoeE2SobizM2)
+* Hours:
+  * Mon-Sat: 4 PM - 2:30 AM
+  * Sun: 4 PM - 12:00 AM
 * The Side Quest is a 21+ Venue
+
+
+
+**16-bit Bar+Arcade**
+
+Over 40 arcade games on the floor: "You drink, YOU PLAY FOR FREE."  Usually have consoles like N64 hooked up to large screens on the patio out front, 80s movies playing inside.
+
+* [Website](http://www.16-bitbar.com/cleveland)
+* [15012 Detroit Ave Lakewood, OH 44107](https://goo.gl/maps/trkWjh13ezJ2)
+* Hours:
+  * Mon-Fri: 4 PM - 2:30 AM
+  * Sat/Sun: NOON - 2:30 AM
